@@ -8,7 +8,7 @@ This is a GitHub project on how to use GitHub in education.  We intend to build 
 3. Debrief.
 
 ### Project timeline:
-Week 1. Setup Project Management
-Week 2. Build prototype
-Week 3. Fork prototype for other four groups
+Week 1. Setup Project Management  
+Week 2. Build prototype  
+Week 3. Fork prototype for other four groups  
 Week 4. Test-feedback-reiterate
